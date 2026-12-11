@@ -566,6 +566,8 @@
                         "DEEPSEEK_V4_PRO",
                         "DEEPSEEK_V4_FLASH",
                         "DEEPSEEK_CHAT",
+                        "S5",
+                        "S5_NANO",
                         "SABIA_3_1",
                         "SABIA_3"
                       ]
@@ -719,8 +721,8 @@
                       "DEEPSEEK_V4_PRO",
                       "DEEPSEEK_V4_FLASH",
                       "DEEPSEEK_CHAT",
-                      "SABIA_3_1",
-                      "SABIA_3"
+                      "S5",
+                      "S5_NANO"
                     ]
                   },
                   "timezone": {
