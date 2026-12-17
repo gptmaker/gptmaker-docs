@@ -3421,6 +3421,11 @@
                   "headers": {
                     "type": "object",
                     "description": "Cabeçalhos adicionais para autenticação ou configuração"
+                  },
+                  "redirectUri": {
+                    "type": "string",
+                    "description": "URL para onde o usuário é redirecionado após concluir a autorização OAuth. Obrigatório quando `authType` for `OAUTH`.",
+                    "example": "https://app.seudominio.com/mcp/callback"
                   }
                 },
                 "required": [

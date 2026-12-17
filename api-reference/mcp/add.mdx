@@ -2,3 +2,7 @@
 title: "Criar conexão MCP"
 openapi: "POST /v2/agent/{agentId}/mcp/add"
 ---
+
+<Note>
+  Quando o `authType` for `OAUTH`, é obrigatório enviar também o campo `redirectUri` no body, com a URL para onde o usuário será redirecionado após concluir a autorização. A resposta trará em `url` o link de autorização para completar o fluxo OAuth.
+</Note>
